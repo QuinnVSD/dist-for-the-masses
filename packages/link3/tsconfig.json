@@ -1,0 +1,11 @@
+// Step 3: + emitDeclarationOnly -> .d.ts only, still in src.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true
+  },
+  "include": [
+    "src"
+  ]
+}

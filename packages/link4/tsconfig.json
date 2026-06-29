@@ -1,0 +1,13 @@
+// Step 4: + outDir, but rootDir "." -> dist/src/index.d.ts.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "rootDir": ".",
+    "outDir": "./dist"
+  },
+  "include": [
+    "src"
+  ]
+}

@@ -1,0 +1,10 @@
+// Step 1: not composite; noEmit. The before-state.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "src"
+  ]
+}

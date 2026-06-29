@@ -1,0 +1,15 @@
+{
+  "name": "@chain/root",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Six isolated hello-world packages — each a frozen snapshot of the TS build-config evolution, all coexisting on disk.",
+  "scripts": {
+    "build": "tsc -p packages/link1 && tsc -p packages/link2 && tsc -p packages/link3 && tsc -p packages/link4 && tsc -p packages/link5 && tsc -p packages/link6",
+    "clean": "node clean.cjs",
+    "start": "tsx apps/consumer/src/index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^5.7.0"
+  }
+}

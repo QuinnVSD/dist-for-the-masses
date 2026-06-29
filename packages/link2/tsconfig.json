@@ -1,0 +1,10 @@
+// Step 2: composite:true -> .js + .d.ts emitted next to source.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true
+  },
+  "include": [
+    "src"
+  ]
+}

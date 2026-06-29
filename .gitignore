@@ -1,0 +1,11 @@
+node_modules/
+
+# dist/ output (steps 4–6) is safe to ignore with a single line — that's the
+# whole payoff of outDir.
+dist/
+*.tsbuildinfo
+
+# NOTE: the co-located generated files in steps 2 & 3 (packages/link2/src/*.js,
+# packages/link3/src/*.d.ts, etc.) are deliberately NOT ignored here. There is
+# no glob that catches them without also catching hand-authored declarations —
+# that impossibility is exactly the point steps 2–3 exist to demonstrate.
